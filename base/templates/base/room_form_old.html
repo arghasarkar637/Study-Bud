@@ -1,0 +1,9 @@
+{% extends "base/main.html" %}
+{% block content %}
+<form method="POST" action="{% url 'create-room' %}">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Create Room</button>
+</form>
+
+{% endblock content %}
